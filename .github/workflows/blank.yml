@@ -34,7 +34,7 @@ jobs:
         run: |
           echo Add other actions to build,
           echo test, and deploy your project.
-- name: Upload a Build Artifact
+ name: Upload a Build Artifact
   uses: actions/upload-artifact@v7.0.2
   with:
     # Artifact name. If the `archive` input is `false`, the name of the file uploaded will be the artifact name.
